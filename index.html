@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+    <nav class="navbar">
+        <h1 class="logo">Samia Islam</h1>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="menu" id="menuBtn">☰</div>
+    </nav>
+
+    <!-- ================= HOME ================= -->
+    <section id="home" class="section home">
+
+        <!-- LEFT SIDE -->
+        <div class="home-text">
+            <h2>Hi, I'm Samia Islam.</h2>
+            <p>Front-End Developer | React Learner</p>
+        </div>
+
+        <!-- RIGHT SIDE -->
+        <div class="home-img">
+            <img src="images/picture.jpeg" alt="Samia">
+        </div>
+
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section id="about" class="section dark">
+        <h2>About Me</h2>
+        <p>I am a passionate web developer who builds modern responsive websites using HTML, CSS, and JavaScript.</p>
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+    <div class="grid">
+        <div class="skill-card html">HTML</div>
+        <div class="skill-card css">CSS</div>
+        <div class="skill-card react">React</div>
+
+    </div>
+
+    <!-- ================= PROJECTS ================= -->
+    <section id="projects" class="section dark">
+
+        <h2>Projects</h2>
+
+        <div class="project-grid">
+
+            <!-- PROJECT 1 -->
+            <div class="project-card">
+
+                <img src="images/geo cover photo.jpeg" alt="Project">
+
+                <div class="project-info">
+                    <h3>Geometry-Gen</h3>
+
+                    <p>
+                        Responsive online Geometry Calculator UI using HTML, CSS & JavaScript.
+                    </p>
+
+                    <div class="project-buttons">
+
+                        <!-- LIVE LINK -->
+                        <a href=" https://samiaanaya.github.io/Geometry-Gen/" target="_blank">
+                            Live Demo
+                        </a>
+
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- PROJECT 2 -->
+            <div class="project-card">
+
+                <img src="images/keyboard test.jpeg" alt="Project">
+
+                <div class="project-info">
+                    <h3>Keyboard Testing Game</h3>
+
+                    <p>
+                        This is a keyboard testing game. By playing this we can improve our typing speed and accuracy.
+                    </p>
+
+                    <div class="project-buttons">
+
+                        <a href="https://samiaanaya.github.io/Alpha-Clash-Pro/" target="_blank">
+                            Live Demo
+                        </a>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section id="contact" class="section dark">
+
+        <h2>Contact Me</h2>
+
+        <div class="contact-container">
+
+            <!-- LEFT SIDE -->
+            <div class="contact-left">
+
+                <h3>Connect With Me</h3>
+
+                <div class="social-icons">
+
+                    <!-- LINKEDIN -->
+                    <a href="https://linkedin.com" target="_blank">
+                        <img src="images/linkdin.jpeg" alt="LinkedIn">
+                    </a>
+
+                    <!-- FACEBOOK -->
+                    <a href="https://facebook.com" target="_blank">
+                        <img src="images/facebook.jpeg" alt="Facebook">
+                    </a>
+
+                    <!-- WHATSAPP -->
+                    <a href="https://wa.me/8801234567890" target="_blank">
+                        <img src="images/whatsapp.jpeg" alt="WhatsApp">
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- RIGHT SIDE -->
+            <div class="contact-right">
+
+                <form>
+
+                    <input type="text" placeholder="Your Name">
+
+                    <input type="email" placeholder="Your Email">
+
+                    <input type="tel" placeholder="Phone Number">
+
+                    <textarea placeholder="Your Message"></textarea>
+
+                    <button type="submit">Send Message</button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+        © 2026 Samia Islam
+    </footer>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
